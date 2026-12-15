@@ -21,8 +21,12 @@
 }
 
 /* Header Image Size */
-.pkp_site_name .is_img img {
-    max-height: 200px;
+@media only screen and (min-width: 768px) {
+    /* Adjusts for screens larger than 768px, typical mobile breakpoint */
+    .has_site_logo .pkp_site_name .is_img img {
+        max-height: 200px;
+        /* Smaller height for mobile devices */
+    }
 }
 
 /* Header Image Size, Mobile Devices and Small Screens */
